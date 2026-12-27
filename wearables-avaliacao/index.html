@@ -1,7 +1,7 @@
 <!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Wearables e avaliação física: o que os números dizem | Murilo Ianelli</title><meta name="description" content="Relógios, anéis e sensores de avaliação física: frequência cardíaca, sono, HRV, VO2 e calorias — o que medir e o que não concluir."><link rel="canonical" href="https://personalmurilo.github.io/wearables-avaliacao/"><meta property="og:type" content="website"><meta property="og:title" content="Wearables e avaliação física: o que os números dizem | Murilo Ianelli"><meta property="og:description" content="Relógios, anéis e sensores de avaliação física: frequência cardíaca, sono, HRV, VO2 e calorias — o que medir e o que não concluir."><meta property="og:url" content="https://personalmurilo.github.io/wearables-avaliacao/"><link rel="alternate" hreflang="pt-BR" href="https://personalmurilo.github.io/wearables-avaliacao/"><link rel="alternate" hreflang="x-default" href="https://personalmurilo.github.io/wearables-avaliacao/"><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"><meta name="theme-color" content="#071827"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta property="og:site_name" content="Murilo Ianelli — Health &amp; Tech"><meta property="og:locale" content="pt_BR"><meta property="og:image" content="https://personalmurilo.github.io/assets/relogio-pulseira-1.svg"><meta property="og:image:width" content="1600"><meta property="og:image:height" content="900"><meta property="og:image:alt" content="Pulseiras e relógios inteligentes de vários modelos"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Wearables e avaliação física: o que os números dizem | Murilo Ianelli"><meta name="twitter:description" content="Relógios, anéis e sensores de avaliação física: frequência cardíaca, sono, HRV, VO2 e calorias — o que medir e o que não concluir."><meta name="twitter:image" content="https://personalmurilo.github.io/assets/relogio-pulseira-1.svg"><style>
 :root{--navy:#071827;--navy2:#0d2a42;--cyan:#0e9fc4;--cyan2:#38d6f5;--ink:#122b3d;--muted:#55707f;--bg:#f4f8fa;--card:#fff;--line:#d8e6ec}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
-body{font-family:Georgia,'Times New Roman',serif;margin:0;background:var(--bg);color:var(--ink);line-height:1.75;font-size:1.08rem}
+body{font-family:Georgia,'Times New Roman',serif;margin:0;overflow-x:hidden;background:var(--bg);color:var(--ink);line-height:1.75;font-size:1.08rem}
 a{color:#087a99}a:focus-visible{outline:3px solid var(--cyan2);outline-offset:2px}
 .skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;z-index:9}
 .topbar{background:var(--navy);color:#eef7ff;font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
@@ -41,26 +41,26 @@ th{background:var(--navy2);color:#fff}tr:nth-child(even) td{background:#f0f6f9}
 .galeria figure{margin:0}.galeria img{aspect-ratio:4/3;object-fit:cover;object-position:center}
 .video{position:relative;padding-top:56.25%;margin:24px 0}
 .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:16px;box-shadow:0 10px 30px rgba(7,24,39,.18)}
-.links a{display:inline-block;margin:6px 10px 6px 0;padding:10px 18px;border:1.5px solid var(--cyan);border-radius:999px;text-decoration:none;font-family:system-ui,sans-serif;font-size:.94rem;background:var(--card)}
+.links{display:flex;flex-wrap:wrap;gap:10px}.links a{display:inline-block;margin:0;padding:10px 18px;border:1.5px solid var(--cyan);border-radius:999px;text-decoration:none;font-family:system-ui,sans-serif;font-size:.94rem;background:var(--card)}
 .links a:hover{background:var(--cyan);color:#fff}
 .autor{display:flex;gap:20px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;margin:40px 0;align-items:flex-start}
 .autor img{width:96px;height:96px;border-radius:50%;object-fit:cover;background:var(--navy2);flex:none}
 .autor h2{margin:0 0 6px;font-size:1.25rem}.autor p{margin:0 0 8px;font-size:1rem}
 .relacionados{margin:40px 0}.relacionados h2{margin-top:0}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;margin:26px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:22px;margin:26px 0}
 .card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 6px 22px rgba(7,24,39,.07);display:flex;flex-direction:column}
-.card>a{display:block;overflow:hidden}.card img{width:100%;max-width:720px;margin-inline:auto;aspect-ratio:16/9;object-fit:cover;object-position:center;display:block;background:var(--navy2)}
+.card>a{display:block;overflow:hidden;aspect-ratio:16/9;flex:none;background:var(--navy2)}.card img{width:100%;height:100%;max-width:none;margin:0;aspect-ratio:16/9;object-fit:cover;object-position:center;display:block;background:var(--navy2)}
 .card .pad{padding:20px 22px}.card h2{font-size:1.3rem;margin:8px 0}
 .card h2 a{color:var(--navy);text-decoration:none}.card h2 a:hover{text-decoration:underline}
 .card p{color:#33566b;font-size:1rem}
 .chip{display:inline-block;font-family:system-ui,sans-serif;font-size:.74rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:#087a99;background:#e8f6fb;border-radius:999px;padding:4px 12px}
 .meta{font-family:system-ui,sans-serif;color:var(--muted);font-size:.88rem}
 .destaque{grid-column:1/-1}
-@media(min-width:760px){.destaque{flex-direction:row;align-items:center}.destaque>a{flex:0 1 560px;align-self:center}.destaque img{width:100%;max-width:560px;aspect-ratio:16/9}.destaque .pad{flex:1;align-self:center}.destaque h2{font-size:1.9rem}}
+@media(min-width:760px){.destaque{flex-direction:row;align-items:center}.destaque>a{flex:0 1 560px;align-self:center;width:min(560px,100%)}.destaque img{width:100%;height:100%;max-width:none;aspect-ratio:16/9}.destaque .pad{flex:1;align-self:center}.destaque h2{font-size:1.9rem}}
 footer{background:var(--navy);color:#b9d6e4;font-family:system-ui,sans-serif;font-size:.92rem}
-footer .wrap{max-width:1080px;margin:auto;padding:28px 22px;display:flex;flex-wrap:wrap;gap:12px 30px;justify-content:space-between}
+footer .wrap{max-width:1080px;margin:auto;padding:28px 22px;display:flex;flex-wrap:wrap;gap:12px 30px;justify-content:space-between;overflow-wrap:anywhere}footer .wrap span{min-width:0}
 footer a{color:var(--cyan2)}
-@media(max-width:640px){body{font-size:1.04rem}.autor{flex-direction:column}.byline img{width:46px;height:46px}th,td{padding:9px}}
+@media(max-width:640px){body{font-size:1.04rem}main{padding:26px 16px 44px}.topbar .wrap,footer .wrap{padding-inline:16px}.grid{gap:18px}.card .pad{padding:18px}.card img{height:100%}.autor{flex-direction:column}.byline img{width:46px;height:46px}th,td{padding:9px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{.topbar,footer,.toc,.links{display:none}body{background:#fff}}
 
