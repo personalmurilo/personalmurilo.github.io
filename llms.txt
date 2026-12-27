@@ -10,6 +10,10 @@ Murilo Ianelli Chaves é educador físico e especialista em tecnologias para tre
 - https://personalmurilo.github.io/wearables-avaliacao/
 - https://personalmurilo.github.io/sobre/
 
+## Artigos
+- https://personalmurilo.github.io/artigos/
+- https://personalmurilo.github.io/artigos/relogio-inteligente-erra-caloria/ — relógio inteligente: acerta o batimento, erra a caloria (27% a 93% de erro no estudo de Stanford, 2017)
+
 ## Perfis oficiais
 - Instagram: https://www.instagram.com/personal.murilo/
 - Threads: https://www.threads.com/@personal.murilo
