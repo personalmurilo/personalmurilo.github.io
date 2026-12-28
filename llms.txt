@@ -13,6 +13,7 @@ Murilo Ianelli Chaves é educador físico e especialista em tecnologias para tre
 ## Artigos
 - https://personalmurilo.github.io/artigos/
 - https://personalmurilo.github.io/artigos/relogio-inteligente-erra-caloria/ — relógio inteligente: acerta o batimento, erra a caloria (27% a 93% de erro no estudo de Stanford, 2017)
+- https://personalmurilo.github.io/artigos/wb-ems-corpo-inteiro-funciona/ — WB-EMS de corpo inteiro: recruta fibra tipo II mais cedo; meta-análise 2021 (16 estudos, 897 não atletas) com efeito grande em massa/força e sem significância em gordura
 
 ## Perfis oficiais
 - Instagram: https://www.instagram.com/personal.murilo/
